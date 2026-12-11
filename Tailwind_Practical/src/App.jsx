@@ -1,11 +1,11 @@
 import { useState } from "react";
-// import HomePage from "./HomePage.jsx";
-// import Lab25_TypographySpacing from "./practicals/Lab25_TypographySpacing.jsx";
-// import Lab26_Sizing from "./practicals/Lab26_Sizing.jsx";
-// import Lab27_EffectsFilters from "./practicals/Lab27_EffectsFilters.jsx";
-// import Lab28_Layouts from "./practicals/Lab28_Layouts.jsx";
-// import Lab29_Animations from "./practicals/Lab29_Animations.jsx";
-// import Lab30_Interactivity from "./practicals/Lab30_Interactivity.jsx";
+import HomePage from "./HomePage.jsx";
+import Lab25_TypographySpacing from "./practicals/Lab25_TypographySpacing.jsx";
+import Lab26_Sizing from "./practicals/Lab26_Sizing.jsx";
+import Lab27_EffectsFilters from "./practicals/Lab27_EffectsFilters.jsx";
+import Lab28_Layouts from "./practicals/Lab28_Layouts.jsx";
+import Lab29_Animations from "./practicals/Lab29_Animations.jsx";
+import Lab30_Interactivity from "./practicals/Lab30_Interactivity.jsx";
 
 const TABS = [
   { id: "home", label: "Home", subtitle: "Overview" },
@@ -72,7 +72,7 @@ export default function App() {
       </header>
 
       {/* Main Content Area */}
-      {/* <main className="flex-1 py-6">
+      <main className="flex-1 py-6">
         {activeTab !== "home" && (
           <div className="max-w-5xl mx-auto px-6 mb-4 flex items-center justify-between">
             <button
@@ -108,7 +108,7 @@ export default function App() {
             <Lab30_Interactivity />
           </div>
         )}
-      </main> */}
+      </main>
 
       {/* Footer */}
       <footer className="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500">
